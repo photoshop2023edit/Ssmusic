@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@drawable/ic_search"
+        android:orderInCategory="1"
+        android:title="@string/search"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_downloads"
+        android:icon="@drawable/ic_file_download"
+        android:orderInCategory="2"
+        android:title="@string/downloads"
+        app:showAsAction="always" />
+    <item
+        android:orderInCategory="3"
+        android:title="Hindi Songs"
+        app:showAsAction="never" />
+    <item
+        android:orderInCategory="4"
+        android:title="New Songs"
+        app:showAsAction="never" />
+    <item
+        android:orderInCategory="5"
+        android:title="Bollywood Songs"
+        app:showAsAction="never" />
+    <item
+        android:orderInCategory="6"
+        android:title="Trending Songs"
+        app:showAsAction="never" />
+    <item
+        android:orderInCategory="7"
+        android:title="Bhajan"
+        app:showAsAction="never" />
+</menu>
